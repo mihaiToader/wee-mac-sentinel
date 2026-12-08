@@ -1,7 +1,6 @@
 # Wee Mac Sentinel
 
-A menu bar app that guards an unlocked Mac you've left running (for example,
-running agents at the office). While it's guarding, any key, click or scroll
+A menu bar app that guards an unlocked Mac you've left running. While it's guarding, any key, click or scroll
 from someone else locks the screen. Your running apps keep running. To stop
 guarding without locking, type your secret.
 
